@@ -1,0 +1,244 @@
+*{
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+.header {
+  background-color: white;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px
+}
+
+.hTitle {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.hTitle:hover {
+  animation-name: box;
+  animation-duration: 2s;
+  animation-iteration-count: 2;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  cursor: pointer;
+}
+
+.hTitle h3 {
+  font-size: 25px;
+  font-weight:bold;
+  text-transform: lowercase;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.hTitle img {
+  height: 80px;
+  width: 80px;
+}
+
+.userInfo {
+  display: flex;
+  border: 1px solid #1d9ad4;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  gap: 30px;
+  background-color: #29B6F6;
+}
+
+@keyframes box {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(5px);
+  }
+}
+
+.userInfo div img {
+  border-radius: 50%;
+  height: 100px;
+  width: auto;
+}
+
+.userInfo .userDetails{
+  font-family: 'Times New Roman', Times, serif;
+  font-weight:normal;
+  font-size: 18px;
+  color:white;
+}
+
+.loginButton button{
+  background-color:white;
+  color: white;
+  border-radius: 20%;
+  height: 60px;
+  width: 100px;
+  border:white;
+}
+
+.loginButton button a {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bolder;
+  font-size: larger;
+  color:#29B6F6;
+  text-decoration: none;
+
+}
+
+.lineSeperator {
+  background-color: #ccc;
+  height: 5px;
+}
+
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  /* Create 5 columns for your menu items */
+  gap: 10px;
+  /* Add space between the items if needed */
+  background-color: white;
+  padding: 10px;
+  /* Optional: add padding for spacing inside the container */
+}
+
+.navbar div{
+  display: inline-block;
+  /* Prevent stretching */
+  text-align: center;
+  padding: 5px 10px;
+  background-color: lightgray;
+  border-radius: 5px;
+  width: auto;
+  /* Width adjusts to content */
+  box-sizing: border-box;
+  /* Include padding and border in the width */
+}
+
+.navbar div:hover {
+  background-color: gray;
+  color: white;
+}
+
+.navbar div:active {
+  background-color: black;
+  color: white;
+}
+
+.navbar div a {
+  text-decoration-line: none;
+  text-align: center;
+  color: white;
+  font-weight: bolder;
+  text-shadow: 5px 0 12px gainsboro;
+}
+
+.navar div a:active {
+  background-color: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+.bodySec {
+  display: flex;
+  height: auto;
+  background-color: gainsboro;
+  justify-content: center;
+}
+
+.bodySec .bodyContent {
+  display: flex;
+  height: auto;
+  width: 1000px;
+  margin: 20px;
+  border: 10px solid gray;
+  border-radius: 5px;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+
+.bodyContent h1 {
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  font-style: normal;
+  cursor: pointer;
+  font-size: xx-large;
+  padding: 10px;
+}
+
+.unContent {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.unContent div {
+  border: 5px solid white;
+  border-radius: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: auto;
+  width: auto;
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.unContent div:hover {
+  box-shadow: 6px 6px 12px white;
+}
+
+.unContent div div img {
+  height: 80px;
+  width: 80px;
+  border-radius: 10px;
+}
+
+.unContent div div img:hover {
+  animation-name: images;
+  animation-duration: 2s;
+  animation-direction: alternate;
+}
+
+@keyframes images {
+  from {
+    transform: translateX(0px);
+  }
+
+  to {
+    transform: translateX(20px);
+  }
+}
+
+.text {
+  border: 30px solid gainsboro;
+  border-radius: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.text:hover {
+  box-shadow: 5px 5px 12px black;
+}
+

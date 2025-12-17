@@ -5,11 +5,11 @@ const Header = () => {
     <section id="header" className="header">
       <div className="hTitle">
         <h3>common app</h3>
-        <img src={icon} />
+        <img src={icon} alt="title" />
       </div>
       <div className="userInfo">
         <div>
-          <img src={userIcon} />
+          <img src={userIcon} alt="userIcon" />
         </div>
         <div className="userDetails">
           <p>Welcome, Ahmad Rezwan!</p>

@@ -9,7 +9,7 @@ const Header = () => {
       </div>
       <div className="userInfo">
         <div>
-          <img src={userIcon} alt="userIcon" />
+          <img src={userIcon} />
         </div>
         <div className="userDetails">
           <p>Welcome, Ahmad Rezwan!</p>
